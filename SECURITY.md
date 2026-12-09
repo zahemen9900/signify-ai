@@ -52,8 +52,8 @@ Out of scope:
 We review reports through the GitHub advisory thread and may ask for a minimal reproduction. We do
 not operate a paid bug bounty.
 
-## Safe harbor
+## Good-faith research
 
-We support good-faith security research. We will not pursue legal action for research that avoids
+We support good-faith security research and will review reports in that spirit. Please avoid
 privacy violations, service disruption, data exfiltration, and access to data that is not yours. If
 you are unsure whether a test is safe, ask first through the advisory thread.
