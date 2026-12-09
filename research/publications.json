@@ -1,0 +1,53 @@
+{
+  "canonicalUrl": "https://www.signify-ai.org/research",
+  "publications": [
+    {
+      "slug": "what-we-learned-before-scaling",
+      "title": "What we learned before scaling Sign2Text",
+      "program": "sign2text",
+      "date": "2026-08-13",
+      "kind": "research note",
+      "status": "current",
+      "evidenceTier": "C",
+      "author": "Signify Research",
+      "deck": "A real visual signal, a decoder that still collapsed, and the evidence-led decision to pursue verified-intent retrieval instead of scaling generation.",
+      "url": "https://www.signify-ai.org/research/sign2text/what-we-learned-before-scaling"
+    },
+    {
+      "slug": "native-v4-output-quality",
+      "title": "A working motion pipeline is not yet learned signing",
+      "program": "text2sign",
+      "date": "2026-08-12",
+      "kind": "research note",
+      "status": "current",
+      "evidenceTier": "C",
+      "author": "Signify Research",
+      "deck": "The first deployed native SMPL-X model moves and renders reliably; frozen evaluation shows why that is not yet the same as learned signing.",
+      "url": "https://www.signify-ai.org/research/text2sign/native-v4-output-quality"
+    },
+    {
+      "slug": "mean-motion-collapse",
+      "title": "A valid render is not a valid sign",
+      "program": "text2sign",
+      "date": "2026-07-20",
+      "kind": "research note",
+      "status": "rejected",
+      "evidenceTier": "C",
+      "author": "Signify Research",
+      "deck": "A deterministic pilot passed the SMPL-X rendering contract while failing to establish caption-specific motion.",
+      "url": "https://www.signify-ai.org/research/text2sign/smplx-reconstruction#negative-results"
+    },
+    {
+      "slug": "smplx-reconstruction",
+      "title": "Video-native SMPL-X reconstruction for Ghanaian Sign Language",
+      "program": "text2sign",
+      "date": "2026-07-18",
+      "kind": "technical report",
+      "status": "current",
+      "evidenceTier": "C",
+      "author": "Signify Research",
+      "deck": "The reconstruction candidates, guarded hand policy, observability failures, evaluation contract, and dataset-promotion boundary.",
+      "url": "https://www.signify-ai.org/research/text2sign/smplx-reconstruction"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">Signify dotted gesture field</title>
+  <desc id="desc">An abstract hand gesture formed from dots, symbols, and language fragments.</desc>
+  <defs>
+    <pattern id="glyphs" width="42" height="32" patternUnits="userSpaceOnUse">
+      <text x="3" y="18" fill="#2454ff" font-family="IBM Plex Mono, monospace" font-size="15">·</text>
+      <text x="23" y="28" fill="#11110f" font-family="IBM Plex Mono, monospace" font-size="10">+</text>
+    </pattern>
+    <pattern id="dense-glyphs" width="26" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="2.2" fill="#2454ff"/>
+      <text x="14" y="18" fill="#c94d2c" font-family="IBM Plex Mono, monospace" font-size="10">:</text>
+    </pattern>
+    <linearGradient id="gesture-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="white"/>
+      <stop offset=".78" stop-color="white" stop-opacity=".72"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade-mask">
+      <rect width="1600" height="720" fill="url(#gesture-fade)"/>
+    </mask>
+    <path id="language-line" d="M-80 574 C248 382 432 696 738 474 C970 304 1170 416 1680 154"/>
+    <path id="echo-line" d="M-30 650 C310 510 502 736 788 548 C1048 376 1260 492 1660 286"/>
+  </defs>
+
+  <g mask="url(#fade-mask)">
+    <path d="M63 630 C104 512 164 428 258 384 C334 348 382 278 399 173 C406 130 425 100 456 106 C487 112 493 146 483 194 L454 321 C451 335 466 340 473 327 L548 145 C563 109 588 89 617 103 C645 117 641 151 625 188 L561 340 C556 353 571 363 580 351 L689 182 C713 145 744 132 770 151 C796 171 784 204 761 237 L663 376 C654 389 668 402 680 392 L808 284 C840 257 874 257 894 283 C913 309 891 338 862 362 L745 457 C728 471 739 495 759 489 L888 449 C934 435 970 447 979 478 C988 509 958 531 914 543 L698 604 C621 626 558 662 509 720 L29 720 Z" fill="url(#glyphs)" opacity=".9"/>
+    <path d="M101 660 C168 531 255 486 343 454 C427 423 477 357 505 255 L467 421 C458 455 483 474 511 452 C553 419 599 408 648 414 C728 423 785 469 811 536 C742 568 677 591 620 626 C567 658 527 688 497 720 L63 720 Z" fill="url(#dense-glyphs)" opacity=".65"/>
+
+    <g fill="none" stroke="#2454ff" stroke-linecap="round">
+      <path d="M30 598 C241 456 408 682 651 515 C884 354 1063 432 1428 214" stroke-width="2" stroke-dasharray="1 14" opacity=".7"/>
+      <path d="M-15 624 C276 472 441 719 722 529 C954 372 1180 456 1608 236" stroke-width="1.5" stroke-dasharray="1 19" opacity=".5"/>
+    </g>
+
+    <text fill="#11110f" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="4" opacity=".55">
+      <textPath href="#language-line">· SIGNAL : MOTION + MEANING · GHANA SIGN LANGUAGE : HUMAN TO HUMAN +</textPath>
+    </text>
+    <text fill="#2454ff" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="6" opacity=".58">
+      <textPath href="#echo-line">+ SEE · UNDERSTAND · RESPOND : LANGUAGE LIVES IN MOVEMENT +</textPath>
+    </text>
+  </g>
+</svg>

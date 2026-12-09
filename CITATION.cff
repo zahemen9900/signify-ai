@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Signify's public materials, please cite this repository or the specific research report you rely on."
+title: "Signify: Ghana-first accessibility platform and research prototype"
+abstract: "Public home for Signify's integration surfaces and published research on Ghanaian Sign Language, English text, and expressive digital motion."
+type: software
+authors:
+  - name: "Signify Research"
+    website: "https://www.signify-ai.org"
+repository-code: "https://github.com/zahemen9900/signify-ai"
+url: "https://www.signify-ai.org"
+license: Apache-2.0
+license-url: "https://github.com/zahemen9900/signify-ai/blob/main/LICENSE"
+date-released: "2026-12-09"
+version: "0.1.0"
+keywords:
+  - "Ghanaian Sign Language"
+  - "sign language"
+  - "accessibility"
+  - "SMPL-X"
+  - "MediaPipe"
+  - "Ghana"

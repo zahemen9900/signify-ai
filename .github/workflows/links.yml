@@ -1,0 +1,32 @@
+name: Link check
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    name: External links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 2
+            --timeout 20
+            --accept 200,204,206,301,302,307,308,403,429
+            --exclude '^https://api\.signify-ai\.org$'
+            --exclude '^https://api\.signify-ai\.org/mcp$'
+            --exclude '^https://api\.signify-ai\.org/v1/'
+            --exclude '^http://www\.w3\.org/'
+            './**/*.md'
+          fail: false

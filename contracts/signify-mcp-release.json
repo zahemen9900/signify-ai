@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "displayName": "Signify MCP",
+  "version": "signify-mcp-v1",
+  "status": "Hosted beta",
+  "endpoint": "https://api.signify-ai.org/mcp",
+  "transport": "Streamable HTTP",
+  "responseMode": "JSON",
+  "architecture": "stateless-per-request",
+  "sessionless": true,
+  "discoveryMethod": "server/discover",
+  "authentication": "manual-bearer-api-key",
+  "oauthAvailable": false,
+  "currentProtocolVersion": "2026-07-28",
+  "verifiedProtocolVersions": ["2025-11-25", "2026-07-28"],
+  "legacyCompatibilityVersion": "2025-11-25",
+  "requestMetadataHeaders": ["MCP-Protocol-Version", "Mcp-Method", "Mcp-Name"],
+  "serverSdk": "mcp==2.0.0",
+  "maximumRequestBytes": 6291456,
+  "maximumFrames": 512,
+  "maximumSourceFps": 240,
+  "maximumTextCharacters": 4096,
+  "tools": [
+    { "name": "generate_sign", "scope": "text2sign:generate", "description": "Generate native SMPL-X motion for exact English text." },
+    { "name": "transcribe_sign", "scope": "sign2text:translate", "description": "Translate already-extracted Sign2Text V2 regional landmark frames with abstention metadata." },
+    { "name": "get_translation_status", "scope": "text2sign:generate", "description": "Read status while a generation remains in the bounded process replay cache." },
+    { "name": "get_translation", "scope": "text2sign:generate", "description": "Read a generation through the stable translation tool name." },
+    { "name": "replay_generated_sign", "scope": "text2sign:generate", "description": "Replay a completed generation from the bounded process cache." },
+    { "name": "list_models", "scope": null, "description": "List deployed experimental translation capabilities for an authenticated key." },
+    { "name": "get_job", "scope": "jobs:read", "description": "Read a tenant-bound asynchronous job without implying executor success." }
+  ]
+}

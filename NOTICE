@@ -1,0 +1,17 @@
+Signify
+Copyright 2026 Zahemen Technologies Inc.
+
+This repository contains material under multiple licenses:
+
+- Code, SDK, and examples: Apache License 2.0 (see LICENSE).
+- Documentation and research prose: Creative Commons Attribution 4.0 International (see LICENSE-docs).
+- Brand assets: All rights reserved. The Signify name, wordmark, gesture-path mark, and brand
+  imagery are brand assets of Zahemen Technologies Inc. They are not licensed under Apache-2.0 or
+  CC BY 4.0. See BRAND.md.
+
+Hosted API use is governed by the Signify Terms of Service at https://www.signify-ai.org/terms.
+This repository grants no license to model weights, training data, the hosted service, or
+third-party assets.
+
+Some brand imagery is illustrative and is not model output, research evidence, or a photograph of
+a real Signify user.

@@ -1,0 +1,8 @@
+{
+  "name": "signify",
+  "transport": "streamable-http",
+  "url": "https://api.signify-ai.org/mcp",
+  "headers": {
+    "Authorization": "Bearer ${SIGNIFY_API_KEY}"
+  }
+}

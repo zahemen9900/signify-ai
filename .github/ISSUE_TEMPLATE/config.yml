@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Product, account, or partnership support
+    url: https://www.signify-ai.org/contact
+    about: Use the Signify contact form for product, research, partnership, or accessibility questions.
+  - name: Report a security vulnerability
+    url: https://github.com/zahemen9900/signify-ai/security/advisories/new
+    about: Report suspected vulnerabilities privately. Do not open a public exploit issue.
+  - name: Canonical developer documentation
+    url: https://www.signify-ai.org/developers/docs
+    about: Read the integration guide for the hosted API, SDK, and MCP server.

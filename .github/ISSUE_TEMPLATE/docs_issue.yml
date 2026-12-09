@@ -1,0 +1,35 @@
+name: Documentation or example issue
+description: Report a broken link, stale contract, or unclear example.
+title: "[docs] "
+labels:
+  - documentation
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Page or file
+      description: Link or repository path.
+      placeholder: "README.md or https://www.signify-ai.org/developers/docs"
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is wrong?
+      description: Include the broken link, stale version, or confusing instruction.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction
+      description: If you have a specific wording or link, include it here.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed API keys, personal data, and raw pose/media payloads from this report.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true

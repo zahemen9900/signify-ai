@@ -1,0 +1,68 @@
+name: Bug report
+description: Report a problem with the SDK, examples, contracts, or documentation.
+title: "[bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Do not include API keys, raw pose data, personal data, or licensed
+        assets. For a suspected vulnerability, use private vulnerability reporting instead of this
+        form.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Surface
+      options:
+        - Python SDK
+        - Examples
+        - Contracts / OpenAPI
+        - Documentation
+        - MCP
+        - Hosted API behavior
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: SDK version, API contract version, Python version, or MCP protocol version where relevant.
+      placeholder: "SDK 0.1.0a3, API 2026-08-09, Python 3.12"
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: Include the actual error or behavior, not only a summary.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Use synthetic or redacted data. Do not include secrets or real user media.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: request_id
+    attributes:
+      label: Request ID (optional)
+      description: Include the request_id from a failed hosted call. Do not include the API key.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed API keys, personal data, and raw pose/media payloads from this report.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true

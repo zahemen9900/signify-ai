@@ -1,0 +1,22 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 42 42"
+  width="42"
+  height="42"
+  fill="none"
+  role="img"
+  aria-labelledby="signify-mark-title signify-mark-description"
+>
+  <title id="signify-mark-title">Signify</title>
+  <desc id="signify-mark-description">Signify gesture-path symbol.</desc>
+
+  <rect x="1" y="1" width="40" height="40" rx="12" fill="#11110F"/>
+  <path
+    d="M29.5 11.5C26.7 8.9 18.6 9.6 15.6 13.6C11.9 18.5 29.8 18.1 26.2 25.4C23.8 30.1 16.6 31.4 12.6 27.5"
+    stroke="#F3ECDD"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+  <circle cx="29.5" cy="11.5" r="2.2" fill="#E8A72B"/>
+  <circle cx="12.6" cy="27.5" r="2.2" fill="#2454FF"/>
+</svg>

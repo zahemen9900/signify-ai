@@ -1,0 +1,72 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "signify-ai"
+version = "0.1.0a4"
+description = "Official Python client for the hosted Signify sign-language API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "Signify AI" }]
+maintainers = [{ name = "Signify AI" }]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Typing :: Typed",
+]
+dependencies = ["httpx>=0.27,<1"]
+
+[project.optional-dependencies]
+numpy = ["numpy>=1.26"]
+dev = [
+  "build>=1.2",
+  "hatchling>=1.27,<2",
+  "mypy>=1.13",
+  "numpy>=1.26",
+  "pip-audit>=2.7",
+  "pytest>=8.3",
+  "pytest-asyncio>=0.24",
+  "ruff>=0.8",
+  "twine>=5.1",
+]
+
+[project.urls]
+Homepage = "https://www.signify-ai.org"
+Documentation = "https://github.com/zahemen9900/signify-ai/tree/main/sdks/python"
+Changelog = "https://github.com/zahemen9900/signify-ai/blob/main/sdks/python/CHANGELOG.md"
+Issues = "https://github.com/zahemen9900/signify-ai/issues"
+Source = "https://github.com/zahemen9900/signify-ai"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/signify_ai"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/signify_ai", "tests", "examples", "README.md", "LICENSE", "CHANGELOG.md", "pyproject.toml"]
+exclude = ["**/__pycache__", "**/*.py[cod]", "/.gitignore", "**/.gitignore"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+packages = ["signify_ai"]
