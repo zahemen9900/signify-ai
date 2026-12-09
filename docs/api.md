@@ -79,8 +79,9 @@ do not assume the width will remain fixed.
 
 `frames` is required, 1–512 frames, where each frame is a finite vector. The canonical V2 wire
 format is a 383-D regional-landmark vector: body (33×4), left hand (21×3), right hand (21×3),
-mouth/face (40×3), presence (4), and `timestamp_s` (1). The zero vector above is a shape
-illustration only; it does not encode meaningful signing.
+mouth/face (40×3), presence (4), and `timestamp_s` (1). The three-value frame above is a shape
+illustration only; a real frame must contain 383 finite values and does not, by itself, encode
+meaningful signing.
 
 The backend retains a 540-D `mediapipe540` compatibility path for earlier alpha clients. Prefer
 the V2 schema for new integrations, and check capability metadata at runtime.
